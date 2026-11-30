@@ -1,1 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>Butterfly Puzzle</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f1e8;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* CSS Grid layout */
+        .container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        header, section, footer {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h1, h2 {
+            color: #526b50;
+        }
+
+        /* Flexbox puzzle */
+        .puzzle {
+            display: flex;
+            flex-wrap: wrap;
+            width: 100%;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+
+        /* Puzzle pieces */
+        .piece {
+            width: 33.3333%;
+            height: auto;
+            display: block;
+        }
+
+        /* Hide the extra puzzle piece */
+        .wrong-piece {
+            display: none;
+        }
+
+        /* Desktop layout */
+        @media screen and (min-width: 700px) {
+            .container {
+                grid-template-columns: 1fr 2fr 1fr;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Section 1 -->
+        <header>
+            <h1>My Butterfly Puzzle</h1>
+
+            <p><strong>Name:</strong> Kaitlyn Byrdy </p>
+
+            <p><strong>Selected Picture:</strong>
+            Vintage Butterfly Illustration</p>
+        </header>
+
+
+        <!-- Section 2 -->
+        <section>
+
+            <h2>Butterfly Puzzle</h2>
+
+            <p>My picture puzzle is assembled using Flexbox.</p>
+
+            <div class="puzzle">
+
+                <img class="piece"
+                src="butterfly-original.png"
+                alt="Butterfly puzzle piece 1">
+
+                <img class="piece"
+                src="butterfly-original.png"
+                alt="Butterfly puzzle piece 2">
+
+                <img class="piece"
+                src="butterfly-original.png"
+                alt="Butterfly puzzle piece 3">
+
+                <img class="piece"
+                src="butterfly-original.png"
+                alt="Butterfly puzzle piece 4">
+
+                <img class="piece"
+                src="butterfly-original.png"
+                alt="Butterfly puzzle piece 5">
+
+                <img class="piece"
+                src="butterfly-original.png"
+                alt="Butterfly puzzle piece 6">
+
+                <img class="piece"
+                src="butterfly-original.png"
+                alt="Butterfly puzzle piece 7">
+
+                <img class="piece"
+                src="butterfly-original.png"
+                alt="Butterfly puzzle piece 8">
+
+                <img class="piece"
+                src="butterfly-original.png"
+                alt="Butterfly puzzle piece 9">
+
+                <!-- Extra hidden puzzle piece -->
+                <img class="piece wrong-piece"
+                src="butterfly-original.png"
+                alt="Extra hidden puzzle piece">
+
+            </div>
+
+        </section>
+
+
+        <!-- Section 3 -->
+        <footer>
+
+            <h2>Assignment Completion Date</h2>
+
+            <p>November 30, 2026</p>
+
+        </footer>
+
+    </div>
+
+</body>
+</html>
