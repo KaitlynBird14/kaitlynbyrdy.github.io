@@ -1,0 +1,132 @@
+/* Shared styles for all three scorecard pages */
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef3f8;
+    color: #243447;
+}
+
+header {
+    background-color: #234e70;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+header h1 {
+    margin: 0 0 10px;
+}
+header p {
+    margin: 0;
+}
+main {
+    width: 95%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+.scorecard {
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #d4dfeb;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+.scorecard h2 {
+    text-align: center;
+    color: #234e70;
+    margin-top: 0;
+}
+.description {
+    text-align: center;
+    color: #586b7c;
+    margin-bottom: 25px;
+}
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    background-color: white;
+}
+th,
+td {
+    border: 1px solid #b8c9d8;
+    padding: 13px 10px;
+    text-align: center;
+    min-width: 55px;
+}
+thead th {
+    background-color: #234e70;
+    color: white;
+}
+tbody th {
+    background-color: #dce9f3;
+    color: #243447;
+}
+/* Pseudo-classes add alternating row colors and a hover highlight. */
+tbody tr:nth-child(even) {
+    background-color: #f0f6fb;
+}
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+tbody tr:hover {
+    background-color: #d1e8fa;
+}
+.winner {
+    margin-top: 25px;
+    font-weight: bold;
+    color: #234e70;
+}
+.page-links {
+    text-align: center;
+    margin: 25px 0;
+}
+.page-links a {
+    display: inline-block;
+    background-color: #3579a8;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    margin: 5px;
+    border-radius: 6px;
+}
+/* Link hover is another pseudo-class. */
+.page-links a:hover {
+    background-color: #183b56;
+    text-decoration: underline;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #234e70;
+    color: white;
+    margin-top: 35px;
+}
+@media screen and (max-width: 600px) {
+    header {
+        padding: 25px 12px;
+    }
+    header h1 {
+        font-size: 25px;
+    }
+    main {
+        width: 96%;
+        margin: 15px auto;
+    }
+    .scorecard {
+        padding: 12px;
+    }
+    th,
+    td {
+        padding: 10px 8px;
+        font-size: 13px;
+    }
+}

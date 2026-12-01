@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS3 Image Effects</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f4f8;
+    color: #222;
+}
+
+header {
+    text-align: center;
+    padding: 28px 12px;
+    color: white;
+    background: linear-gradient(135deg, #263b65, #4776a8);
+}
+
+main {
+    max-width: 1050px;
+    margin: 22px auto;
+    padding: 0 14px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.project {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 16px #0002;
+    text-align: center;
+    overflow: hidden;
+}
+
+.project h2 {
+    font-size: 1.15rem;
+    margin: 5px 0 12px;
+}
+
+.project img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    display: block;
+    transition: transform .2s;
+}
+
+.project img:hover {
+    transform: scale(1.03);
+}
+
+.project p {
+    color: #555;
+    font-size: .95rem;
+    line-height: 1.4;
+}
+
+/* PENGUINS */
+.penguins img {
+    filter: grayscale(30%) contrast(1.15);
+    border-radius: 50%;
+    box-shadow: 0 8px 16px #0005;
+}
+
+/* FOOTBALL FIELD */
+.field-border {
+    padding: 12px;
+    border: 8px solid #c9b46b;
+    border-radius: 8px;
+    background:
+        repeating-linear-gradient(
+            0deg,
+            #fff 0 2px,
+            #e9d9a8 2px 32px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent 0 2px,
+            #b79c55 2px 32px
+        );
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+}
+
+.football img {
+    filter: saturate(1.3) contrast(1.1);
+}
+
+/* DINOSAUR */
+.dinosaur img {
+    filter: sepia(.2) saturate(1.4) contrast(1.1);
+    border: 5px ridge #557246;
+}
+
+/* SEAGULL */
+.seagull img {
+    filter: grayscale(100%);
+    border-radius: 12px;
+    box-shadow: 8px 8px 0 #c7d8e5;
+}
+
+/* BUTTERFLY */
+.butterfly img {
+    filter: hue-rotate(12deg) saturate(1.3);
+    border-radius: 16px;
+    box-shadow: 0 0 20px #ff8c4066;
+}
+
+/* THEATER */
+.theater img {
+    filter: brightness(.85) contrast(1.2);
+    border: 8px double #b58a47;
+    box-shadow: 0 10px 20px #0006;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    font-size: .85rem;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>CSS3 Image Effects</h1>
+    <p>Six pictures styled with CSS3 effects.</p>
+</header>
+
+<main>
+<section class="gallery">
+
+<!-- PROJECT 1: PENGUINS -->
+<article class="project penguins">
+<h2>Penguins</h2>
+
+<img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDACAWGBwYFCAcGhwkIiAmMFA0MCwsMGJGSjpQdGZ6eHJmcG6AkLicgIiuim5woNqirr7EztDOfJri8uDI8LjKzsb/2wBDASIkJDAqMF40NF7GhHCExsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsb/wAARCABQAHcDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAIBAwQFBv/EADAQAAIBAgQEBQQBBQEAAAAAAAECAAMRBBIhMRNBUWEFIoGRsSMyQnHwFFJTcqHB/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAECA//EABkRAQEBAAMAAAAAAAAAAAAAAAARAQIhMf/aAAwDAQACEQMRAD8A6BbU6wzd5R59yjARc1twRKjTn7wz95nzr1kgq2xEC/P3hxB1lNoQq3iDrDiDrKrTDiPEkpVCipmtoTfSQdPiDrJD32uZlw5qVEV20LC4UDaaqr1MNQL8MOgHmANiIpEcUdTDi9zMGH8Qw9RygBUsbAkTTXzUqiqFzZhpKi7i9zAVLmwvKb3uLEEbiWUD9QW9YUwq2bnCWnKXzAAmElIipWQ6XJmSoWfTSw2kg3BN7QGo3ECk0mP5RqKBDdiT+pZYdYZRbRpUMXp8kPvBai31QW7mLlHWTp1kUuMxa4cLlpqQ245yup4fSxCitXQrVZQSqtoJmxH1cUyjYAL/AD3nXrKbaTHL1rEUGQqrGw0l5qIRa4IPLrOdRckup0ynQTRTIaovltNay4RGDopWVleoxYhDtaa8BWbHUgKlWzUjvz/c5+K+9wBpc295PhdYUsYoY2R/Kf8AyM6XXexiLUVeH942aKt+Ec2lTkRtBPP9uo6yXAQ6kH9SommxBF4RVax2vCIFKanQ+8jIf4Y5IuTpEAA5yhgvW8ghjtJuLbw9f+QICtAlQLnl3k6X3Mrri9F7f2n4gYKPnxCFtA7i/qZ6FheebYFcrL0B9Z6Vj5Qe15z1pzqwy4h8ptpv0leG4lDxbgvWaohW4zcpqyhXNRvubQdhIqsuRmAGbI1j6RSPPYlr1Hsbg7TPqNRoRNKpmps3O8oeaZegoVeLh6b2+4XMbYzL4a4/oUB5E/M1XW80JB16wkAC+8IBzgAY2TXUXH7gEN9AYEWMmxjhG3ykDvJyG3OQV6xKobhP/qfiXBSYhvs0Dn0V4vDQbm07VZrLbtM/hGU4UrYFkYjvGxB+oi33YC0xrRKrXfLyXSUVny2BOhNj66R73Zj1JMoxAuDfYayKwqjIHR1KkEg3HeY33M9XjBTqYF3cAgJmB6GeWZbkmazWddXw0WwS3HM/M1adBEwYyYSktvxBlt+02iFYgi0I43EIEFlubfMnim1r6RSgB/L3MLDpAc1WI3NopY2sWNv3IsLaXt3hblrAAP37yKjBFLNoBJsQdB/yJVw61wA+bToSIE+FN9WqRoH19f4ZTVrlvEQl9m9poo0xRB4YINpnXw9RV4pquXve8xFWVqq0mu23xK3GdCx0DbSx8LxGOY3U8isY0DmGZtByC2iLTYxsvhLrfmFHvOJwXFPNkYg87Tr4mi1fDmmGA82YEjaZqeBqCqKnGHl2CroJYgwWNzZKL03b8QyD5nQKEGwEp4dT/K3oBFNOrvxW9pqMtApkHXrCUinULa1GtCB//9k=" alt="Penguins">
+
+<p>Filter, rounded frame, and shadow.</p>
+</article>
+
+<!-- PROJECT 2: FOOTBALL FIELD -->
+<article class="project football">
+<h2>Football Field with Tic-Tac-Toe Border</h2>
+
+<div class="field-border">
+<img src="https://images.unsplash.com/photo-1729008014139-e4c1d4920a97?auto=format&fit=crop&fm=jpg&q=80&w=1000" alt="Aerial view of a football field">
+</div>
+
+<p>Enhanced color with a grid-style border.</p>
+</article>
+
+<!-- PROJECT 3: DINOSAUR -->
+<article class="project dinosaur">
+<h2>Dinosaur</h2>
+
+<img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDACAWGBwYFCAcGhwkIiAmMFA0MCwsMGJGSjpQdGZ6eHJmcG6AkLicgIiuim5woNqirr7EztDOfJri8uDI8LjKzsb/2wBDASIkJDAqMF40NF7GhHCExsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsb/wAARCABQAHgDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAgMEAQAF/8QALxAAAgICAQMDAgQGAwAAAAAAAQIAEQMhEgQxQRMiUWFxFCMysQUzgZGh0bLB8P/EABcBAQEBAQAAAAAAAAAAAAAAAAEAAgP/xAAZEQEBAQEBAQAAAAAAAAAAAAAAARECIVH/2gAMAwEAAhEDEQA/ANFqm/3iMqZG2SSPiIOZuPeZ+IyX3kweXQrx4mxNGNbDBfvD6VSwOZwDXa/MoHEITkAJPgTPVwz1MMSlwFFE+Ljh01Ym/LJe9GCMxReOMUR5qCufK4I5kTlOqbIXlZ0oNYAnJlLkmvdd35m53BWmqx8d4gBlHLi3H5Imp4DyzKhYjzJheTIWOzHDJyUjvcEIzH8tCa70JuVO9LivInbaEndzy2ZZm50A6kcRv4kWUi9COKVxc9rhLT8AxrdQExO767HzGZVVFC8vd3uRtLzMDkahQBoTotjsm73Okzh4F9oQXjsxmNVCg/3i3yeo3tGh5mgq6W+PqM1qv6R9YGR2bJXK2PgQMGDLkIT9CeTPRXDi6dPaAKFk+Zzs2lKvT5uNm5npZBehGZut4sAnaLwtkd2IhkRRFHuQRPXwoyYFUHle7qQpiF2yhj5s0BNyfxH0zwxguQKoaAnXnnPSqbp8Qyc/THL69v7SXqevx9PpKdvgHUi6nP1PUMPVIC3oDxJkRTYIPKKkVYeuzZMts5Kt3Ah5kTIOaaIG1A7ydU4YrUDly18xmIkDmxo/9xkFNNY8RLdxs19xr/Mjz/zWINi9Quryvy437bJ+/wD6pOGmFjSNTpoIM6BMfMeCop8bg4nI1F8GHgzUVidAzRj0seb0kLHetQPxnqkjJqxWop8WR1HZR9TFlCgozMgNZSSB3qP6ctjV3+NCJ50g1uZiysho1QNm4qKRnyMjAkD4AHaLBRVqgpA/rcH8UhB5JRI7jcUc3E6c0O1iaipjF8pFrWwbMY2HDkYEkqfNSd2fNZ2q/F1FHFxPtevsYasXZ8mDCoruNXInyguQv6Tv7GaqWNtZPcn4iTQJ8X4+sSPJ7sYbvx1AVWY0qk/aUqoYhTtTQapdjxYyoKKSPHxKzfRHlDE1dwNXOnrt09+FQH48TpYkTPYAAq4LZVxIFSiY3IRjVea21SdPTyZTephmFo3J/eSf6x/AHYOo0dIoUPjNkd5PkJTIQbuFvwjYEAVBGVlUhSKPcEXcLGXyMFVSzGUYv4exyfmHiNWPMpVqXmHa34/tNKoBoEn6CPfHj6fqHAauJoExmXqA4xvyUNVMPBhezqH1aAABEFsgY9pTkPhl1EOguwAfoITvTKWWa7IPHyJ1e0htr3UzaABokH9pwO+R14b/AHOhYj8RUtwPxoXrtPO0DR7Risy6B3Nys2L/AMQ9fOwNzohGshT4Nkzo4NHlYNjcud3FDEGx8xNy3lNErrzEpmbGCh7TkpFHSZWBcWfpD9L18tksb/zJMDsuU3Yueh0+RlRqAN6B+sKr4rAxdMhVAOYXlFdTn44yU7rR+6t/oxQJAANElBv7RRYllF2FX+8QnyZPUZsrDZN19ZwJBB7t+0e1FWIQAkXFFGOM8O5G/mZw6wnj7ibJEH1Swo9oOXlVnQGhAY8VAliGwr3KQRAY332YPMkV4mggi5qRuOL2KZQfrMBHIFRMO5qmrqaip2hjo8b+Cf3nQVFoSf8AjqdNM4//2Q==" alt="Dinosaur">
+
+<p>Sepia tone, saturation, contrast, and border.</p>
+</article>
+
+<!-- PROJECT 4: SEAGULL -->
+<article class="project seagull">
+<h2>Seagull</h2>
+
+<img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDACAWGBwYFCAcGhwkIiAmMFA0MCwsMGJGSjpQdGZ6eHJmcG6AkLicgIiuim5woNqirr7EztDOfJri8uDI8LjKzsb/2wBDASIkJDAqMF40NF7GhHCExsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsb/wAARCABPAHgDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAMEAQIF/8QAMRAAAgIBAwIFAwIFBQAAAAAAAQIAEQMEEiExQRMiUWFxBTKBkaEUQkOx0VJicoLB/8QAGAEAAwEBAAAAAAAAAAAAAAAAAAECAwT/xAAcEQEBAQEBAAMBAAAAAAAAAAAAARECEiExUUH/2gAMAwEAAhEDEQA/AFcw59YcXMuaOZvMOfX94E8Rul07anIQppR9zekNOTSbmz0f4fSrk8JcORyBZY3Un1WnXENyAgehNxSyqvFibmoG4bveFxpHMOYWKhYgQuHHcQ/MPmABJ95lmbYuEAAxuEOPWEAzibUKm1AwpVFLFQzdh2jtPnzNmVFsgnhV4ERUo+nMuPWpfexM7xLdac92fD2Qnlo1F5MOOry8j0ji1STXuvhUX2ntBoQ/h2aVAO1KIjIcNdFv4iSzH+e4tgo+5iYDGu6XSpfxOgEbGW3bSOx7/EmyagJwtRDahz34j1N5i8qD0dTOSCh5FGSLn4qeqiqdCGykAhSbMeleJ/Ehs8mZUmXVFtnAO7rVkrH42LUXUgWQaHNdjHqPNdVCdV7wjS01fWAXceIEi/tAnQZ+AoqunEnVY5IAPW5h4N3zGFXP3ATiu0NGL8Wv34wH+8dfeOfUYiAWCtXqJ5XIPQTd3rUmz8aTr9XN/C5bO1V/aRanS4zZx5/+pEPyP1mMg+ZO1Wx5b2GojmMTTZXokbQe5l4xJuvaN3rGbKPLKvzHtLUiaOl4v/lUaMCkAOWcejEmdlyjEAhvf1mb26UQPmORN6MV1RdqY8S/CCcVfeZdnm/zOlHP+JaPtuwXZNCEw7l5o1CGkd4ftX45nBxc/cb+ZQcRLEMf2qc+Ct8kX8SWmE7KFVd9yYeBRFOC3tHnGu3sPS4Ih7JY9bgWEjTLRLOSfaaMGMnuBH3XQD8mL8TseR/t5hsh4X4Cjq36C4HAgytutQFF/PMYwTGA3h5G70BZicmpRdQ/iY3BNfjgcRarzZG7cAs+Y/mpyVW7UNO01Wj3gMrJfRj0llY2A5BHtHsTiBVDdiT2qUY8WarA49zcqbGK8nX1gEfoW/AEBiV8bEncFrsTOfANcBP7SywDwp/SDJvIoFT61A8S48AVwXA294R4wsH8zAD5hAY0pkP8rcnvNGCrtVA92nm6j6jqGbax2L/pX/MWuR3o2a+ZPpXl6OfUYcHl8rHuFF/vFDWoykjF162ZBmVgb96i9xHlUC+sW2/R5FebKMpPPFdB2nf08KVyleoI5r5kL5MyqaYAjmgolf0d2yLqCeT5f/ZPyp0+XKCeUSuhC3IcisH3PlYlj16y4g0D7D+0jzEjFX6SdtK1wMqJ/Uv2qC6zLj4wsUQ9gJHXIl2LGpQlugPSVM5L7MX6hqWFeK1zh9TqGSzlc++6puzTod7Y2I7jdGrqtPtATCVA+DL9SjEi6nUtaDLkK/NxuPLqMQ3eM4B7XOjlyMhKeXvY4itQ+zFZN9hXeK0YzU6nJmoFySPU9YSUMzAsFBAhDA//2Q==" alt="Seagull">
+
+<p>Grayscale, rounded corners, and shadow.</p>
+</article>
+
+<!-- PROJECT 5: BUTTERFLY -->
+<article class="project butterfly">
+<h2>Butterfly</h2>
+
+<img src="https://images.unsplash.com/photo-1688113101539-4518d55b6b68?auto=format&fit=crop&fm=jpg&q=80&w=1000" alt="Butterfly resting on a flower">
+
+<p>Color adjustment and soft glow.</p>
+</article>
+
+<!-- PROJECT 6: THEATER STAGE -->
+<article class="project theater">
+<h2>Theater Stage</h2>
+
+<img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDACAWGBwYFCAcGhwkIiAmMFA0MCwsMGJGSjpQdGZ6eHJmcG6AkLicgIiuim5woNqirr7EztDOfJri8uDI8LjKzsb/2wBDASIkJDAqMF40NF7GhHCExsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsb/wAARCABDAHgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAMBAgQFBv/EADEQAAEDAgQEBgECBwAAAAAAAAEAAhEDIQQSMUETUWFxIjKBkbHB8AUzFEJDUpKy0f/EABgBAQEBAQEAAAAAAAAAAAAAAAECAAME/8QAHhEBAQADAQEAAwEAAAAAAAAAAAECESESMSJBQlH/2gAMAwEAAhEDEQA/AOdSHjbJgTunvqU80AXG45rOZgABHDcBBC4vSmqczidVVgzuEaCyhxLGOG4SqdUtJ3GqZOC2S9bhAkaWUtcxrTmMWiyzteH3ktnpKlvDLY4h/wAVPl0mTUKzAJAJJKYMU0Uj4Sbc1iD6QHnIEzGW6txKXDjPeIENR4jejjiKZN2n3VeLTuA4i0XWbOw3zEHtZQCwnzH2T4g9NWxPNJqtsCNyl5iCS0mORCo+q49ITMejLLi4IcbajVPFRobeTpAWSi4yRA0VwHRPNNiZeNNZ7HtlpIMzCFmAc0g80LHa5jIT6p5pmM2xCRI4ZAWghxg5gG5dPRTVRmrDwv7LPTHjHda6rbPAv4fpZaX7jZV4/HPKflG9jBIsNQkht9Nh8hPa6XAi/l+Qkzc/m4TF5fSHiw/N0yg97aLmNIyvPiBAVX+Ud/tXw8ZHA9EudJYJA7FPotEt7t+0lnk9D9p1KZEdPgrFcwGmw8jfpKxYh0bXTiAGuJ5N+knGPDiY5n5R+1/zSaNnHstTWZg3sFnw4u8kbLS0eGQYygHupy+pw+K1GhtQNtYIVASSJ/tQhTSMFWcxxyHKNSqkEQCdE1/6jVeHNBhpGizOqguu6CjojZhadFxdxXloi3VZcWGtY/LEB4j2KrMuF9QioC/DuHVvwVpOkinVLXa8vlXLwZ/N0ttJ19NFbgv6LpuI7QTYd/tMwwcWPhhIESRtZQKD3GOv2un+l0XNweMadXMEexTLBY5DP2/T/qaHhpPp/qgYWsGeU6cu6h2GqibfkI3FKPqEz6K2GdOIvyd8FR/D1M3qpoUnMqyR/K74Wtmm7t0KTcOcKS9xbUjbdZXtbAhVebx2+FD6rQbuXORRtPDPrPIpgvdGiFVlZzPE0wY2MITE2/4UBcjokVDdNLwHTNjrCU6CdVcRl8XouywTomAuc0m4aVnGUJza1MNAcCiw43SdOanOdgfdUNSkd3AdkZ6ezz7I0r00MqEaz7rs/pRNXC1SdzA9l5+WG3EHwtVDGVsPTyUqrA2Z2VTUTlblEVKrjIdMgwUh07SfVDiHvL3VGyTJuolo/qBHFS0SdESRuql1KZL5PQKTVpDQE90N6BeS3KdZ1SN1d1RrjMKhy7Srjnldn0yXNdGwQlscGg63Qp0dqElRJQhWhJcTuolCFiFKELNAhCEEQhCFmCEISESVGY80IWAkoQhYP//Z" alt="Theater Stage">
+
+<p>Brightness, contrast, double border, and shadow.</p>
+</article>
+
+</section>
+</main>
+
+<footer>
+Made with HTML and CSS3.
+</footer>
+
+</body>
+</html>
