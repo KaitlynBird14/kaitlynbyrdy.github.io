@@ -1,0 +1,310 @@
+/* =====================================
+   SONGBYRDY STUDIOS - MAIN STYLESHEET
+   ===================================== */
+
+/* General page settings */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f5ed;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Website header */
+
+.site-header {
+    background-color: #214d3a;
+    color: white;
+    text-align: center;
+    padding: 25px 15px 0;
+    border-bottom: 5px solid #c5a66a;
+}
+
+.header-content h1 {
+    margin: 0;
+    font-size: 36px;
+    letter-spacing: 1px;
+}
+
+.header-content p {
+    margin: 5px 0 20px;
+    font-size: 16px;
+}
+
+/* Navigation bar */
+
+.main-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px;
+    background-color: #183b2c;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a:focus {
+    background-color: #c5a66a;
+    color: #183b2c;
+    border-color: white;
+}
+
+/* Page banners */
+
+.page-banner {
+    background-color: #e8eadf;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 2px solid #d4d0c3;
+}
+
+.page-banner h2 {
+    color: #214d3a;
+    font-size: 32px;
+    margin: 0 0 10px;
+}
+
+.page-banner p {
+    font-size: 18px;
+    margin: 0;
+}
+
+/* Main content sections */
+
+.content-section {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #dedbd0;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.content-section h2 {
+    color: #214d3a;
+    border-bottom: 2px solid #c5a66a;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.content-section p {
+    font-size: 16px;
+}
+
+/* Product card layout */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.product-card {
+    background-color: #faf9f4;
+    border: 2px solid #dedbd0;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.14);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 7px;
+    border: 1px solid #d4d0c3;
+}
+
+.product-card h3 {
+    color: #214d3a;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.product-card p {
+    font-size: 15px;
+}
+
+.product-card ul {
+    text-align: left;
+    padding-left: 25px;
+}
+
+/* Lists */
+
+.content-section ol,
+.content-section ul {
+    line-height: 1.9;
+}
+
+.content-section li {
+    margin-bottom: 5px;
+}
+
+/* Buttons and links */
+
+.button {
+    display: inline-block;
+    background-color: #214d3a;
+    color: white;
+    text-decoration: none;
+    border: 2px solid #214d3a;
+    border-radius: 6px;
+    padding: 11px 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover,
+.button:focus {
+    background-color: #c5a66a;
+    color: #183b2c;
+    border-color: #c5a66a;
+}
+
+.back-home {
+    text-align: center;
+    margin: 35px 0;
+}
+
+/* Contact form */
+
+form {
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+form div {
+    margin-bottom: 18px;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    color: #214d3a;
+    margin-bottom: 6px;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bdb9ad;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    background-color: #ffffff;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    outline: 2px solid #214d3a;
+    border-color: #214d3a;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+/* Footer */
+
+.site-footer {
+    background-color: #183b2c;
+    color: white;
+    text-align: center;
+    padding: 22px 15px;
+    margin-top: 45px;
+    border-top: 4px solid #c5a66a;
+}
+
+.site-footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #c9c5b9;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #214d3a;
+    color: white;
+}
+
+/* Responsive layout for phones and tablets */
+
+@media screen and (max-width: 800px) {
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header-content h1 {
+        font-size: 30px;
+    }
+}
+
+@media screen and (max-width: 550px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-banner h2 {
+        font-size: 26px;
+    }
+
+    .content-section {
+        margin: 20px 12px;
+        padding: 18px;
+    }
+
+    .main-nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .main-nav a {
+        width: 90%;
+        text-align: center;
+    }
+}
