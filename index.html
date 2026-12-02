@@ -10,11 +10,6 @@
 <meta name="description" content="Explore guitars, pianos, microphones, headphones, and music equipment at SongByrdy Studios.">
 
 <style>
-
-/* ==============================
-   GENERAL WEBSITE DESIGN
-============================== */
-
 * {
   box-sizing: border-box;
   scroll-behavior: smooth;
@@ -32,42 +27,19 @@ h1, h2, h3 {
   font-family: Arial, Helvetica, sans-serif;
 }
 
-h1 {
-  font-size: 38px;
-}
+h1 { font-size: 38px; }
+h2 { color: #264c37; }
+h3 { color: #355b43; }
+p { font-size: 16px; }
+img { max-width: 100%; }
 
-h2 {
-  color: #264c37;
-}
-
-h3 {
-  color: #355b43;
-}
-
-p {
-  font-size: 16px;
-}
-
-img {
-  max-width: 100%;
-}
-
-a {
-  color: #24563a;
-}
-
-a:hover {
-  color: #8b642d;
-}
+a { color: #24563a; }
+a:hover { color: #8b642d; }
 
 :focus-visible {
   outline: 3px solid #e2a944;
   outline-offset: 4px;
 }
-
-/* ==============================
-   HEADER
-============================== */
 
 header {
   background-color: #ffffff;
@@ -87,10 +59,6 @@ header p {
   color: #69786d;
 }
 
-/* ==============================
-   NAVIGATION
-============================== */
-
 nav {
   background-color: #264c37;
   border-bottom: 3px solid #183526;
@@ -108,9 +76,7 @@ nav ul {
   justify-content: center;
 }
 
-nav li {
-  margin: 0;
-}
+nav li { margin: 0; }
 
 nav a {
   display: block;
@@ -125,10 +91,6 @@ nav a:focus {
   background-color: #426b4e;
   color: #ffffff;
 }
-
-/* ==============================
-   MAIN CONTENT
-============================== */
 
 main {
   max-width: 1150px;
@@ -150,9 +112,7 @@ section {
   margin-bottom: 25px;
 }
 
-.page-heading h2 {
-  margin-top: 0;
-}
+.page-heading h2 { margin-top: 0; }
 
 .hero {
   display: grid;
@@ -166,9 +126,7 @@ section {
   margin-bottom: 30px;
 }
 
-.hero h2 {
-  margin-top: 0;
-}
+.hero h2 { margin-top: 0; }
 
 .hero img {
   width: 100%;
@@ -178,9 +136,15 @@ section {
   border-radius: 10px;
 }
 
-/* ==============================
-   BUTTONS
-============================== */
+figure {
+  margin: 0;
+}
+
+figcaption {
+  font-size: 14px;
+  color: #69786d;
+  padding-top: 6px;
+}
 
 .button {
   display: inline-block;
@@ -199,10 +163,6 @@ section {
   color: white;
 }
 
-/* ==============================
-   PRODUCT CARDS
-============================== */
-
 .products {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -218,9 +178,7 @@ section {
   transition: transform 0.2s ease;
 }
 
-.product:hover {
-  transform: translateY(-4px);
-}
+.product:hover { transform: translateY(-4px); }
 
 .product img {
   width: 100%;
@@ -230,22 +188,13 @@ section {
   border-radius: 7px;
 }
 
-.product h3 {
-  margin-bottom: 5px;
-}
-
-.product p {
-  margin-top: 5px;
-}
+.product h3 { margin-bottom: 5px; }
+.product p { margin-top: 5px; }
 
 .price {
   color: #345b42;
   font-weight: bold;
 }
-
-/* ==============================
-   GENERAL CONTENT BOXES
-============================== */
 
 .content-box {
   background-color: white;
@@ -265,10 +214,6 @@ section {
   grid-template-columns: 1fr 1fr;
   gap: 22px;
 }
-
-/* ==============================
-   TABLE
-============================== */
 
 .table-container {
   overflow-x: auto;
@@ -303,10 +248,6 @@ tbody tr:nth-child(even) {
   background-color: #edf3ee;
 }
 
-/* ==============================
-   CONTACT FORM
-============================== */
-
 form {
   background-color: white;
   border: 2px solid #c6d4c8;
@@ -331,9 +272,7 @@ input, select, textarea {
   font-size: 16px;
 }
 
-textarea {
-  resize: vertical;
-}
+textarea { resize: vertical; }
 
 button {
   background-color: #345b42;
@@ -347,13 +286,7 @@ button {
   margin-top: 20px;
 }
 
-button:hover {
-  background-color: #52775b;
-}
-
-/* ==============================
-   ANIMATION
-============================== */
+button:hover { background-color: #52775b; }
 
 .music-bars {
   display: flex;
@@ -388,10 +321,6 @@ button:hover {
   to { height: 75px; }
 }
 
-/* ==============================
-   FOOTER
-============================== */
-
 footer {
   background-color: #264c37;
   color: white;
@@ -400,56 +329,21 @@ footer {
   border-top: 5px solid #183526;
 }
 
-footer a {
-  color: #f3d69b;
-}
-
-/* ==============================
-   MOBILE RESPONSIVE DESIGN
-============================== */
+footer a { color: #f3d69b; }
 
 @media screen and (max-width: 800px) {
-
-  .products {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .hero {
-    grid-template-columns: 1fr;
-  }
-
-  .columns {
-    grid-template-columns: 1fr;
-  }
-
+  .products { grid-template-columns: 1fr 1fr; }
+  .hero { grid-template-columns: 1fr; }
+  .columns { grid-template-columns: 1fr; }
 }
 
 @media screen and (max-width: 550px) {
-
-  header h1 {
-    font-size: 29px;
-  }
-
-  nav a {
-    padding: 12px;
-    font-size: 14px;
-  }
-
-  main {
-    padding: 14px;
-  }
-
-  .products {
-    grid-template-columns: 1fr;
-  }
-
-  .hero img {
-    height: 240px;
-  }
-
+  header h1 { font-size: 29px; }
+  nav a { padding: 12px; font-size: 14px; }
+  main { padding: 14px; }
+  .products { grid-template-columns: 1fr; }
+  .hero img { height: 240px; }
 }
-
-/* ACCESSIBILITY: REDUCED MOTION */
 
 @media (prefers-reduced-motion: reduce) {
   * {
@@ -458,24 +352,15 @@ footer a {
     scroll-behavior: auto !important;
   }
 }
-
 </style>
 </head>
 
 <body>
 
-<!-- ==============================
-     WEBSITE HEADER
-============================== -->
-
 <header id="home">
   <h1>SongByrdy Studios</h1>
   <p>Find Your Sound. Play Your Song.</p>
 </header>
-
-<!-- ==============================
-     NAVIGATION
-============================== -->
 
 <nav aria-label="Main navigation">
 <ul>
@@ -490,42 +375,33 @@ footer a {
 
 <main>
 
-<!-- ==============================
-     HOMEPAGE
-============================== -->
+<!-- HOMEPAGE -->
 
 <section id="welcome">
-
 <div class="hero">
-
 <div>
 <h2>Welcome to SongByrdy Studios</h2>
-
 <p>
 Discover instruments and audio equipment for musicians,
 beginners, performers, and music lovers.
 Whether you're learning your first song or creating
 your next recording, find inspiration here.
 </p>
-
 <a class="button" href="#guitars">Explore Our Music Store</a>
 </div>
 
 <figure>
 <img
-src="https://images.unsplash.com/photo-1516280440614-37939bbxcd81?auto=format&fit=crop&w=1000&q=85"
-alt="Musicians performing on a stage">
+src="https://images.cdn-files-a.com/uploads/2128907/2000_65e5e9f9f00df.jpg"
+alt="Musicians recording and performing together">
 <figcaption>Music brings creativity and people together.</figcaption>
 </figure>
-
 </div>
-
 </section>
 
 <!-- SHOP CATEGORIES -->
 
 <section>
-
 <div class="page-heading">
 <h2>Explore Our Collections</h2>
 <p>Browse instruments and equipment to find your perfect sound.</p>
@@ -535,10 +411,9 @@ alt="Musicians performing on a stage">
 
 <article class="product">
 <img
-src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=900&q=85"
-alt="Guitar"
+src="https://www.bodostrumentimusicali.com/wp-content/uploads/2021/05/IMG_9940.jpg"
+alt="Guitars displayed in a music store"
 loading="lazy">
-
 <h3>Guitars</h3>
 <p>Acoustic, electric, and bass guitars for every style.</p>
 <a class="button" href="#guitars">Shop Guitars</a>
@@ -546,10 +421,9 @@ loading="lazy">
 
 <article class="product">
 <img
-src="https://images.unsplash.com/photo-1520523839897-bd0b52f945d0?auto=format&fit=crop&w=900&q=85"
-alt="Piano"
+src="https://images.unsplash.com/photo-1768777270711-a02ee9b50ad7?auto=format&fit=crop&w=1000&q=85"
+alt="Piano keyboard"
 loading="lazy">
-
 <h3>Pianos & Keyboards</h3>
 <p>Keys for practicing, composing, and performing.</p>
 <a class="button" href="#keyboards">Shop Keyboards</a>
@@ -557,10 +431,9 @@ loading="lazy">
 
 <article class="product">
 <img
-src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=85"
-alt="Microphone"
+src="https://ueeshop.ly200-cdn.com/u_file/UPAH/UPAH886/2110/photo/85851dc117.jpg"
+alt="Microphone in a recording studio"
 loading="lazy">
-
 <h3>Microphones</h3>
 <p>Equipment for vocals, recording, and performance.</p>
 <a class="button" href="#microphones">Shop Microphones</a>
@@ -568,10 +441,9 @@ loading="lazy">
 
 <article class="product">
 <img
-src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85"
-alt="Headphones"
+src="https://images.unsplash.com/photo-1674658556545-f18d4080ab6c?auto=format&fit=crop&w=1000&q=85"
+alt="Over-ear headphones"
 loading="lazy">
-
 <h3>Headphones & Audio</h3>
 <p>Listening and studio monitoring equipment.</p>
 <a class="button" href="#headphones">Shop Audio</a>
@@ -580,28 +452,22 @@ loading="lazy">
 </div>
 </section>
 
-<!-- ==============================
-     GUITARS
-============================== -->
+<!-- GUITARS -->
 
 <section id="guitars">
-
 <div class="page-heading">
 <h2>Guitars</h2>
 <p>Find your rhythm, your style, and your sound.</p>
 </div>
 
 <div class="hero">
-
 <div>
 <h2>Guitars for Every Musician</h2>
-
 <p>
 From acoustic melodies to electric rock, guitars are
 one of the most versatile instruments in music.
 Explore different styles and discover your next instrument.
 </p>
-
 <ul>
 <li>Acoustic guitars</li>
 <li>Electric guitars</li>
@@ -611,15 +477,15 @@ Explore different styles and discover your next instrument.
 </div>
 
 <img
-src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=1000&q=85"
-alt="Guitar collection">
+src="https://www.bodostrumentimusicali.com/wp-content/uploads/2021/05/IMG_9940.jpg"
+alt="Guitars displayed in a music store">
 </div>
 
 <div class="products">
 
 <article class="product">
 <img
-src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=900&q=85"
+src="https://www.bodostrumentimusicali.com/wp-content/uploads/2021/05/IMG_9940.jpg"
 alt="Acoustic guitar"
 loading="lazy">
 <h3>Acoustic Guitar</h3>
@@ -629,7 +495,7 @@ loading="lazy">
 
 <article class="product">
 <img
-src="https://images.unsplash.com/photo-1525201548942-d8b0b4c0e2b9?auto=format&fit=crop&w=900&q=85"
+src="https://images.unsplash.com/photo-1616066959475-3ece465f7025?auto=format&fit=crop&w=1000&q=85"
 alt="Electric guitar"
 loading="lazy">
 <h3>Electric Guitar</h3>
@@ -639,7 +505,7 @@ loading="lazy">
 
 <article class="product">
 <img
-src="https://images.unsplash.com/photo-1564186763535-885b5f1f5b9a?auto=format&fit=crop&w=900&q=85"
+src="https://www.bodostrumentimusicali.com/wp-content/uploads/2021/05/IMG_9940.jpg"
 alt="Bass guitar"
 loading="lazy">
 <h3>Bass Guitar</h3>
@@ -658,30 +524,23 @@ loading="lazy">
 <li>Remember to check for cables, picks, and other accessories.</li>
 </ul>
 </div>
-
 </section>
 
-<!-- ==============================
-     KEYBOARDS
-============================== -->
+<!-- KEYBOARDS -->
 
 <section id="keyboards">
-
 <div class="page-heading">
 <h2>Pianos & Keyboards</h2>
 <p>Bring melodies to life with the power of keys.</p>
 </div>
 
 <div class="hero">
-
 <div>
 <h2>Find Your Perfect Keyboard</h2>
-
 <p>
 Explore instruments for practicing, songwriting, performing,
 and creating music at home or in the studio.
 </p>
-
 <ul>
 <li>Digital pianos</li>
 <li>Portable keyboards</li>
@@ -691,15 +550,15 @@ and creating music at home or in the studio.
 </div>
 
 <img
-src="https://images.unsplash.com/photo-1520523839897-bd0b52f945d0?auto=format&fit=crop&w=1000&q=85"
-alt="Piano keys">
+src="https://images.unsplash.com/photo-1768777270711-a02ee9b50ad7?auto=format&fit=crop&w=1000&q=85"
+alt="Musician playing piano keys">
 </div>
 
 <div class="products">
 
 <article class="product">
 <img
-src="https://images.unsplash.com/photo-1520523839897-bd0b52f945d0?auto=format&fit=crop&w=900&q=85"
+src="https://images.unsplash.com/photo-1768777270711-a02ee9b50ad7?auto=format&fit=crop&w=1000&q=85"
 alt="Digital piano"
 loading="lazy">
 <h3>Digital Piano</h3>
@@ -709,8 +568,8 @@ loading="lazy">
 
 <article class="product">
 <img
-src="https://images.unsplash.com/photo-1552422535-c5b7f3e7b9e4?auto=format&fit=crop&w=900&q=85"
-alt="Electronic keyboard"
+src="https://images.unsplash.com/photo-1768777270711-a02ee9b50ad7?auto=format&fit=crop&w=1000&q=85"
+alt="Portable keyboard"
 loading="lazy">
 <h3>Portable Keyboard</h3>
 <p class="price">Example price: $100–$500</p>
@@ -719,8 +578,8 @@ loading="lazy">
 
 <article class="product">
 <img
-src="https://images.unsplash.com/photo-1520523839897-bd0b52f945d0?auto=format&fit=crop&w=900&q=85"
-alt="Keyboard instrument"
+src="https://images.unsplash.com/photo-1768777270711-a02ee9b50ad7?auto=format&fit=crop&w=1000&q=85"
+alt="Stage keyboard"
 loading="lazy">
 <h3>Stage Keyboard</h3>
 <p class="price">Example price: $400–$1,500</p>
@@ -738,31 +597,24 @@ loading="lazy">
 <li>Consider portability and available sounds.</li>
 </ul>
 </div>
-
 </section>
 
-<!-- ==============================
-     MICROPHONES
-============================== -->
+<!-- MICROPHONES -->
 
 <section id="microphones">
-
 <div class="page-heading">
 <h2>Microphones</h2>
 <p>Capture your voice and every sound clearly.</p>
 </div>
 
 <div class="hero">
-
 <div>
 <h2>Recording Starts Here</h2>
-
 <p>
 Microphones help capture vocals, instruments, podcasts,
 performances, and recordings. Explore different microphone
 types to find what fits your needs.
 </p>
-
 <ul>
 <li>USB microphones</li>
 <li>Dynamic microphones</li>
@@ -772,7 +624,7 @@ types to find what fits your needs.
 </div>
 
 <img
-src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=1000&q=85"
+src="https://ueeshop.ly200-cdn.com/u_file/UPAH/UPAH886/2110/photo/85851dc117.jpg"
 alt="Studio microphone">
 </div>
 
@@ -780,7 +632,7 @@ alt="Studio microphone">
 
 <article class="product">
 <img
-src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=85"
+src="https://ueeshop.ly200-cdn.com/u_file/UPAH/UPAH886/2110/photo/85851dc117.jpg"
 alt="USB recording microphone"
 loading="lazy">
 <h3>USB Microphone</h3>
@@ -790,7 +642,7 @@ loading="lazy">
 
 <article class="product">
 <img
-src="https://images.unsplash.com/photo-1598387993281-cecf8a71a8f8?auto=format&fit=crop&w=900&q=85"
+src="https://ueeshop.ly200-cdn.com/u_file/UPAH/UPAH886/2110/photo/85851dc117.jpg"
 alt="Dynamic microphone"
 loading="lazy">
 <h3>Dynamic Microphone</h3>
@@ -800,7 +652,7 @@ loading="lazy">
 
 <article class="product">
 <img
-src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=85"
+src="https://ueeshop.ly200-cdn.com/u_file/UPAH/UPAH886/2110/photo/85851dc117.jpg"
 alt="Studio recording microphone"
 loading="lazy">
 <h3>Condenser Microphone</h3>
@@ -819,31 +671,24 @@ loading="lazy">
 <li>Consider microphone stands and pop filters.</li>
 </ul>
 </div>
-
 </section>
 
-<!-- ==============================
-     HEADPHONES
-============================== -->
+<!-- HEADPHONES -->
 
 <section id="headphones">
-
 <div class="page-heading">
 <h2>Headphones & Audio</h2>
 <p>Hear every note and detail.</p>
 </div>
 
 <div class="hero">
-
 <div>
 <h2>Listen to Music Your Way</h2>
-
 <p>
 Explore headphones for everyday listening, practice,
 recording, and monitoring. Good audio equipment can
 help you enjoy and understand music in new ways.
 </p>
-
 <ul>
 <li>Studio headphones</li>
 <li>Wireless headphones</li>
@@ -853,15 +698,15 @@ help you enjoy and understand music in new ways.
 </div>
 
 <img
-src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=85"
-alt="Headphones">
+src="https://images.unsplash.com/photo-1674658556545-f18d4080ab6c?auto=format&fit=crop&w=1000&q=85"
+alt="Over-ear headphones">
 </div>
 
 <div class="products">
 
 <article class="product">
 <img
-src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85"
+src="https://images.unsplash.com/photo-1674658556545-f18d4080ab6c?auto=format&fit=crop&w=1000&q=85"
 alt="Studio headphones"
 loading="lazy">
 <h3>Studio Headphones</h3>
@@ -871,7 +716,7 @@ loading="lazy">
 
 <article class="product">
 <img
-src="https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=900&q=85"
+src="https://images.unsplash.com/photo-1674658556545-f18d4080ab6c?auto=format&fit=crop&w=1000&q=85"
 alt="Wireless listening headphones"
 loading="lazy">
 <h3>Wireless Headphones</h3>
@@ -881,7 +726,7 @@ loading="lazy">
 
 <article class="product">
 <img
-src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=900&q=85"
+src="https://images.unsplash.com/photo-1674658556545-f18d4080ab6c?auto=format&fit=crop&w=1000&q=85"
 alt="Headphones for listening to music"
 loading="lazy">
 <h3>Practice Headphones</h3>
@@ -900,32 +745,25 @@ loading="lazy">
 <li>Make sure the headphones work with your equipment.</li>
 </ul>
 </div>
-
 </section>
 
-<!-- ==============================
-     ABOUT & CONTACT
-============================== -->
+<!-- ABOUT AND CONTACT -->
 
 <section id="about">
-
 <div class="page-heading">
 <h2>About SongByrdy Studios</h2>
 <p>Music, creativity, and inspiration for everyone.</p>
 </div>
 
 <div class="hero">
-
 <div>
 <h2>Our Story</h2>
-
 <p>
 SongByrdy Studios is a place for music lovers to explore
 instruments and equipment. From guitars and pianos to
 microphones and headphones, music offers endless ways
 to learn, create, and express yourself.
 </p>
-
 <p>
 Whether you are a beginner or an experienced musician,
 there is always something new to discover.
@@ -933,15 +771,14 @@ there is always something new to discover.
 </div>
 
 <img
-src="https://images.unsplash.com/photo-1516280440614-37939bbxcd81?auto=format&fit=crop&w=1000&q=85"
-alt="Musicians playing music together">
+src="https://images.cdn-files-a.com/uploads/2128907/2000_65e5e9f9f00df.jpg"
+alt="Musicians recording and performing together">
 </div>
 
 <div class="columns">
 
 <div class="content-box">
 <h2>What We Value</h2>
-
 <ul>
 <li>Creativity and self-expression</li>
 <li>Music education and learning</li>
@@ -951,41 +788,32 @@ alt="Musicians playing music together">
 </ul>
 
 <h2>Helpful Music Links</h2>
-
 <ul>
 <li>
 <a href="https://www.musiciansfriend.com/"
-target="_blank"
-rel="noopener">
+target="_blank" rel="noopener">
 Explore musical equipment at Musician's Friend
 </a>
 </li>
-
 <li>
 <a href="https://www.fender.com/"
-target="_blank"
-rel="noopener">
+target="_blank" rel="noopener">
 Explore guitars and music at Fender
 </a>
 </li>
-
 <li>
 <a href="https://www.roland.com/"
-target="_blank"
-rel="noopener">
+target="_blank" rel="noopener">
 Explore keyboards and music equipment at Roland
 </a>
 </li>
 </ul>
-
 </div>
 
 <div>
-
 <h2>Contact Us</h2>
 
 <form id="contactForm">
-
 <label for="name">Your Name</label>
 <input type="text" id="name" name="name" required>
 
@@ -993,7 +821,6 @@ Explore keyboards and music equipment at Roland
 <input type="email" id="email" name="email" required>
 
 <label for="interest">What are you interested in?</label>
-
 <select id="interest" name="interest">
 <option>Guitars</option>
 <option>Pianos & Keyboards</option>
@@ -1006,29 +833,19 @@ Explore keyboards and music equipment at Roland
 <textarea id="message" name="message" rows="5" required></textarea>
 
 <button type="submit">Send Message</button>
-
 <p id="response" aria-live="polite"></p>
-
 </form>
 
-<p>
-<small>Messages are not actually sent or stored by this form.</small>
-</p>
-
+<p><small>Messages are not actually sent or stored by this form.</small></p>
 </div>
 
 </div>
-
 </section>
 
-<!-- ==============================
-     MUSIC ANIMATION
-============================== -->
+<!-- MUSIC ANIMATION -->
 
 <section class="content-box">
-
 <h2>Music in Motion</h2>
-
 <p>
 Music is made of rhythm, movement, and sound.
 Watch the animated bars represent a moving sound wave.
@@ -1042,28 +859,20 @@ Watch the animated bars represent a moving sound wave.
 <span></span>
 <span></span>
 <span></span>
-<span></span>
 </div>
-
 </section>
 
-<!-- ==============================
-     EQUIPMENT COMPARISON TABLE
-============================== -->
+<!-- EQUIPMENT COMPARISON TABLE -->
 
 <section>
-
 <div class="page-heading">
 <h2>Equipment Comparison Guide</h2>
 <p>Explore a few types of music equipment and their uses.</p>
 </div>
 
 <div class="table-container">
-
 <table>
-
 <caption>Music equipment and example prices</caption>
-
 <thead>
 <tr>
 <th>Equipment</th>
@@ -1071,93 +880,62 @@ Watch the animated bars represent a moving sound wave.
 <th>Example Price</th>
 </tr>
 </thead>
-
 <tbody>
-
 <tr>
 <td>Acoustic Guitar</td>
 <td>Songwriting and unplugged music</td>
 <td>$150–$450</td>
 </tr>
-
 <tr>
 <td>Digital Piano</td>
 <td>Practice and composition</td>
 <td>$250–$1,200</td>
 </tr>
-
 <tr>
 <td>Microphone</td>
 <td>Vocals and recording</td>
 <td>$50–$400</td>
 </tr>
-
 <tr>
 <td>Headphones</td>
 <td>Listening and monitoring</td>
 <td>$30–$300</td>
 </tr>
-
 <tr>
 <td>Electric Guitar</td>
 <td>Amplified musical performance</td>
 <td>$200–$900</td>
 </tr>
-
 </tbody>
-
 </table>
-
 </div>
 
 <p><small>Prices are examples and may vary by brand and model.</small></p>
-
 </section>
 
 </main>
 
-<!-- ==============================
-     FOOTER
-============================== -->
-
 <footer>
-
 <h2>SongByrdy Studios</h2>
-
 <p>Find Your Sound. Play Your Song.</p>
-
-<p>
-<a href="#home">Back to Top</a>
-</p>
-
+<p><a href="#home">Back to Top</a></p>
 <p>
 External music resources:
 <a href="https://www.musiciansfriend.com/"
-target="_blank"
-rel="noopener">
+target="_blank" rel="noopener">
 Musician's Friend
 </a>
 </p>
-
 <p>&copy; 2026 SongByrdy Studios</p>
-
 </footer>
 
-<!-- ==============================
-     CONTACT FORM SCRIPT
-============================== -->
-
 <script>
-
 document.getElementById("contactForm").addEventListener("submit", function(event) {
-
   event.preventDefault();
 
   document.getElementById("response").textContent =
     "Thank you for contacting SongByrdy Studios! Your form has been completed.";
-
 });
-
 </script>
 
 </body>
